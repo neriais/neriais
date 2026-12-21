@@ -39,4 +39,4 @@ The work in these repositories is independent and does not represent the positio
 
 ## Contact
 
-[neriasebastien@gmail.com](mailto:neriasebastien@gmail.com) · [LinkedIn](https://www.linkedin.com/in/neriasebastien/) · [Medium](https://medium.com/@neriasebastien) · ORCID [0000-0003-1331-7384](https://orcid.org/0000-0003-1331-7384)
+[LinkedIn](https://www.linkedin.com/in/neriasebastien/) · [Medium](https://medium.com/@neriasebastien) · ORCID [0000-0003-1331-7384](https://orcid.org/0000-0003-1331-7384)
