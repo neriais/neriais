@@ -33,8 +33,6 @@ I write on [Medium](https://medium.com/@neriasebastien) about AI safety, governa
 
 - Director-level leader of faculty development programs at an academic medical center
 - Graduate school of education faculty member
-- Member, AI Competencies Working Group, Association of American Medical Colleges
-- Emerging Voices Fellow, Center for Humane Technology
 - Ed.D. in Educational Leadership, with earlier work in special education, school psychology, and K-12 teaching in Saint Lucia, Trinidad and Tobago, and the United States
 
 The work in these repositories is independent and does not represent the positions of any employer.
